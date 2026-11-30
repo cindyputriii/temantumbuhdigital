@@ -1,0 +1,912 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Teman Tumbuh Digital — Bantu UMKM Naik Kelas Lewat Pemasaran Digital yang Terukur</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <!-- Google Fonts: Plus Jakarta Sans & Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        heading: ['"Plus Jakarta Sans"', 'sans-serif'],
+                    },
+                    colors: {
+                        charcoal: '#0F172A',
+                        softgray: '#F8FAFC',
+                        indigoaccent: '#4F46E5',
+                        emeraldaccent: '#059669',
+                    },
+                    boxShadow: {
+                        'clean': '0 4px 20px -2px rgba(15, 23, 42, 0.05), 0 2px 6px -1px rgba(15, 23, 42, 0.03)',
+                        'card': '0 14px 34px -4px rgba(15, 23, 42, 0.08), 0 4px 12px -2px rgba(15, 23, 42, 0.04)',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-white text-charcoal font-sans antialiased selection:bg-indigoaccent selection:text-white">
+
+    <!-- ===================================================================== -->
+    <!-- 1. CLEAN MINIMALIST HEADER (Fokus Konversi Tanpa Distraksi Menu)       -->
+    <!-- ===================================================================== -->
+    <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-slate-200/80">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 py-3 flex items-center justify-between gap-2 sm:gap-4">
+            <!-- Brand Logo Mark + Nama -->
+            <a href="#" class="flex items-center gap-2.5 shrink-0">
+                <div class="w-9 h-9 sm:w-10 sm:h-10 rounded-xl bg-indigoaccent text-white flex items-center justify-center shadow-sm">
+                    <i data-lucide="sprout" class="w-5 h-5 stroke-[2.25]"></i>
+                </div>
+                <div>
+                    <span class="font-heading font-extrabold text-sm sm:text-base tracking-tight text-charcoal block leading-none">
+                        Teman Tumbuh <span class="text-indigoaccent">Digital</span>
+                    </span>
+                    <span class="text-[10px] font-medium text-slate-500 mt-0.5 block">
+                        Partner Tumbuh UMKM Indonesia
+                    </span>
+                </div>
+            </a>
+
+            <!-- Subtle Urgency Pill Badge (Tampil di layar sedang/besar) -->
+            <div class="hidden md:inline-flex items-center gap-2 bg-amber-50 border border-amber-200/80 text-amber-800 text-xs font-semibold px-3.5 py-1.5 rounded-full">
+                <span class="w-2 h-2 rounded-full bg-amber-500 animate-pulse"></span>
+                <span>Sisa 4 Slot Audit Gratis Minggu Ini</span>
+            </div>
+
+            <!-- Quick WhatsApp CTA Button -->
+            <a href="https://wa.me/6285831076236?text=Halo%20Teman%20Tumbuh%20Digital%2C%20saya%20pemilik%20UMKM%20dan%20ingin%20tanya-tanya%20soal%20jasa%20pemasaran%20digital." target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 bg-emeraldaccent hover:bg-emerald-700 text-white text-xs sm:text-sm font-bold px-3.5 sm:px-4 py-2.5 rounded-xl shadow-sm transition transform hover:-translate-y-0.5 shrink-0">
+                <i data-lucide="message-circle" class="w-4 h-4"></i>
+                <span class="hidden sm:inline">Tanya via WA •</span>
+                <span>0858-3107-6236</span>
+            </a>
+        </div>
+    </header>
+
+    <!-- ===================================================================== -->
+    <!-- 2. HERO SECTION                                                       -->
+    <!-- ===================================================================== -->
+    <section class="bg-gradient-to-b from-softgray to-white pt-10 pb-16 sm:pt-16 sm:pb-24 px-4 sm:px-6 border-b border-slate-200/80">
+        <div class="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+            
+            <!-- Kolom Kiri: Headline, Subheadline & CTA -->
+            <div class="lg:col-span-7 space-y-6">
+                <!-- Badge -->
+                <div class="flex flex-wrap items-center gap-2">
+                    <span class="inline-flex items-center gap-2 bg-indigo-50 border border-indigo-100 px-3.5 py-1.5 rounded-full text-xs font-bold text-indigoaccent">
+                        <i data-lucide="heart-handshake" class="w-3.5 h-3.5"></i>
+                        <span>Partner Pemasaran Digital Ramah UMKM</span>
+                    </span>
+                    <span class="md:hidden inline-flex items-center gap-1.5 bg-amber-50 border border-amber-200 px-3 py-1.5 rounded-full text-[11px] font-semibold text-amber-800">
+                        <span class="w-1.5 h-1.5 rounded-full bg-amber-500 animate-pulse"></span>
+                        Sisa 4 Slot Audit Gratis
+                    </span>
+                </div>
+
+                <!-- Benefit-Driven Headline -->
+                <h1 class="font-heading text-3xl sm:text-5xl lg:text-[46px] font-extrabold leading-[1.16] tracking-tight text-charcoal">
+                    Fokus Urus Produkmu, Biar Kami Bantu <span class="text-indigoaccent">Datangkan Pembelinya.</span>
+                </h1>
+
+                <!-- Subheadline Ramah UMKM -->
+                <p class="text-slate-600 text-base sm:text-lg leading-relaxed max-w-2xl">
+                    Nggak perlu pusing istilah teknis yang ribet atau takut saldo iklan habis tanpa hasil. <strong class="text-charcoal font-semibold">Teman Tumbuh Digital</strong> membantu UMKM menjalankan iklan Meta/TikTok Ads, Google Search, hingga pembuatan halaman jualan (*landing page*) yang terbukti mendatangkan chat pembeli setiap hari.
+                </p>
+
+                <!-- Primary & Secondary CTA -->
+                <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3.5 pt-1">
+                    <a href="https://wa.me/6285831076236?text=Halo%20Teman%20Tumbuh%20Digital%2C%20saya%20ingin%20Konsultasi%20Gratis%20untuk%20membantu%20penjualan%20usaha%20saya." target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2.5 bg-indigoaccent hover:bg-indigo-700 text-white font-bold text-sm sm:text-base px-6 py-4 rounded-2xl shadow-clean transition transform hover:-translate-y-0.5">
+                        <i data-lucide="message-circle" class="w-5 h-5"></i>
+                        <span>Konsultasi Gratis via WhatsApp</span>
+                    </a>
+                    <a href="#simulasi-budget" class="inline-flex items-center justify-center gap-2 bg-white hover:bg-softgray border border-slate-200 text-charcoal font-bold text-sm sm:text-base px-6 py-4 rounded-2xl shadow-clean transition">
+                        <i data-lucide="calculator" class="w-5 h-5 text-emeraldaccent"></i>
+                        <span>Hitung Estimasi Biaya</span>
+                    </a>
+                </div>
+
+                <!-- Poin Kepercayaan Singkat -->
+                <div class="flex flex-wrap items-center gap-x-6 gap-y-2 pt-1 text-xs font-medium text-slate-500">
+                    <span class="flex items-center gap-1.5"><i data-lucide="check-circle-2" class="w-4 h-4 text-emeraldaccent"></i> Bahasa Laporan Mudah Dipahami</span>
+                    <span class="flex items-center gap-1.5"><i data-lucide="check-circle-2" class="w-4 h-4 text-emeraldaccent"></i> Akun Iklan 100% Milik Anda</span>
+                    <span class="flex items-center gap-1.5"><i data-lucide="check-circle-2" class="w-4 h-4 text-emeraldaccent"></i> Bisa Mulai dari Budget Terjangkau</span>
+                </div>
+            </div>
+
+            <!-- Kolom Kanan: Clean Bento Metrics Card -->
+            <div class="lg:col-span-5">
+                <div class="bg-white border border-slate-200 rounded-3xl p-6 sm:p-7 shadow-card space-y-5">
+                    <div class="flex items-center justify-between border-b border-slate-100 pb-4">
+                        <div>
+                            <span class="text-[11px] font-bold uppercase tracking-wider text-indigoaccent block">Rata-Rata Hasil Klien UMKM</span>
+                            <h2 class="font-heading text-lg font-extrabold text-charcoal mt-0.5">Dampak Nyata Setelah 60–90 Hari</h2>
+                        </div>
+                        <span class="inline-flex items-center gap-1 bg-emerald-50 text-emeraldaccent border border-emerald-200 text-[11px] font-bold px-3 py-1 rounded-full">
+                            <i data-lucide="trending-up" class="w-3.5 h-3.5"></i> Terukur
+                        </span>
+                    </div>
+
+                    <!-- Bento Grid Metrik -->
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+                        <!-- Metrik 1: ROAS 4.2x -->
+                        <div class="bg-softgray border border-slate-200/80 rounded-2xl p-4 flex flex-col justify-between">
+                            <div class="w-9 h-9 rounded-xl bg-emerald-50 border border-emerald-100 text-emeraldaccent flex items-center justify-center mb-3">
+                                <i data-lucide="coins" class="w-5 h-5"></i>
+                            </div>
+                            <div>
+                                <span class="font-heading text-2xl sm:text-3xl font-extrabold text-emeraldaccent block">4.2x</span>
+                                <span class="text-xs font-bold text-charcoal mt-1 block">Rata-Rata ROAS</span>
+                                <span class="text-[11px] text-slate-500">Omzet balik 4x lipat dari biaya iklan</span>
+                            </div>
+                        </div>
+
+                        <!-- Metrik 2: -38% Biaya Iklan Boncos -->
+                        <div class="bg-softgray border border-slate-200/80 rounded-2xl p-4 flex flex-col justify-between">
+                            <div class="w-9 h-9 rounded-xl bg-indigo-50 border border-indigo-100 text-indigoaccent flex items-center justify-center mb-3">
+                                <i data-lucide="shield-alert" class="w-5 h-5"></i>
+                            </div>
+                            <div>
+                                <span class="font-heading text-2xl sm:text-3xl font-extrabold text-indigoaccent block">-38%</span>
+                                <span class="text-xs font-bold text-charcoal mt-1 block">Biaya Iklan Boncos</span>
+                                <span class="text-[11px] text-slate-500">Lebih hemat karena target tepat sasaran</span>
+                            </div>
+                        </div>
+
+                        <!-- Metrik 3 (Full Width): +145% Chat Pembeli Masuk -->
+                        <div class="sm:col-span-2 bg-indigo-50/60 border border-indigo-100 rounded-2xl p-4 flex items-center justify-between gap-4">
+                            <div class="flex items-center gap-3.5">
+                                <div class="w-11 h-11 rounded-xl bg-white border border-indigo-100 text-indigoaccent flex items-center justify-center shrink-0 shadow-sm">
+                                    <i data-lucide="message-square-plus" class="w-5 h-5"></i>
+                                </div>
+                                <div>
+                                    <span class="text-xs font-bold text-charcoal block">Chat Pembeli Masuk (WhatsApp/DM)</span>
+                                    <span class="text-[11px] text-slate-500">Calon pembeli serius yang siap transaksi</span>
+                                </div>
+                            </div>
+                            <span class="font-heading text-2xl sm:text-3xl font-extrabold text-charcoal shrink-0">+145%</span>
+                        </div>
+                    </div>
+
+                    <div class="pt-1 text-center">
+                        <a href="#klaim-audit" class="text-xs font-bold text-indigoaccent hover:text-indigo-700 inline-flex items-center gap-1 transition">
+                            <span>Cek potensi usahamu lewat Audit Gratis sekarang</span>
+                            <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- 3. RELATABLE UMKM PROBLEM VS. SOLUTION COMPARISON                     -->
+    <!-- ===================================================================== -->
+    <section class="py-16 sm:py-24 px-4 sm:px-6 max-w-6xl mx-auto">
+        <div class="text-center max-w-2xl mx-auto mb-12 space-y-3">
+            <span class="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-widest text-indigoaccent bg-indigo-50 border border-indigo-100 px-3.5 py-1.5 rounded-full">
+                Kenapa Banyak Iklan UMKM Boncos?
+            </span>
+            <h2 class="font-heading text-2xl sm:text-4xl font-extrabold text-charcoal">
+                Beda Cara Jalankan Iklan, Beda Jauh Hasilnya
+            </h2>
+            <p class="text-slate-600 text-sm sm:text-base">
+                Banyak pemilik usaha mengira iklan online itu mahal—padahal masalahnya hanya karena belum memakai cara yang terarah.
+            </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8">
+            <!-- Kartu Kiri: Cara Lama (Iklan Tebak-Tebakan) -->
+            <div class="bg-softgray border border-slate-200 rounded-3xl p-6 sm:p-8 shadow-clean space-y-5">
+                <div class="flex items-center gap-3.5 pb-4 border-b border-slate-200">
+                    <div class="w-11 h-11 rounded-2xl bg-rose-50 border border-rose-100 text-rose-600 flex items-center justify-center shrink-0">
+                        <i data-lucide="x-circle" class="w-6 h-6"></i>
+                    </div>
+                    <div>
+                        <span class="text-[11px] font-bold uppercase tracking-wider text-rose-600">Sering Dialami UMKM</span>
+                        <h3 class="font-heading text-xl font-extrabold text-charcoal">Cara Lama (Iklan Tebak-Tebakan)</h3>
+                    </div>
+                </div>
+
+                <ul class="space-y-4 text-sm text-slate-600">
+                    <li class="flex items-start gap-3">
+                        <i data-lucide="x" class="w-5 h-5 text-rose-500 shrink-0 mt-0.5"></i>
+                        <span><strong class="text-charcoal">Asal Klik Tombol "Promosikan Postingan":</strong> Iklan tampil ke orang yang tidak butuh produkmu, saldo habis tapi yang tanya sepi.</span>
+                    </li>
+                    <li class="flex items-start gap-3">
+                        <i data-lucide="x" class="w-5 h-5 text-rose-500 shrink-0 mt-0.5"></i>
+                        <span><strong class="text-charcoal">Bingung Baca Data Rumit:</strong> Tidak tahu iklan mana yang menghasilkan pembeli dan mana yang cuma buang-buang uang.</span>
+                    </li>
+                    <li class="flex items-start gap-3">
+                        <i data-lucide="x" class="w-5 h-5 text-rose-500 shrink-0 mt-0.5"></i>
+                        <span><strong class="text-charcoal">Tautan Jualan Berantakan:</strong> Calon pembeli bingung cara pesan atau melihat daftar harga karena tidak ada halaman penawaran khusus.</span>
+                    </li>
+                    <li class="flex items-start gap-3">
+                        <i data-lucide="x" class="w-5 h-5 text-rose-500 shrink-0 mt-0.5"></i>
+                        <span><strong class="text-charcoal">Habis Waktu Ngurus Teknis:</strong> Pemilik usaha kelelahan mengurus produksi sekaligus memikirkan setting iklan.</span>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Kartu Kanan: Bersama Teman Tumbuh Digital -->
+            <div class="bg-white border-2 border-indigoaccent rounded-3xl p-6 sm:p-8 shadow-card space-y-5 relative overflow-hidden">
+                <div class="absolute top-0 right-0 bg-indigoaccent text-white text-[10px] font-bold uppercase tracking-wider px-4 py-1.5 rounded-bl-2xl">
+                    Pendampingan Terarah
+                </div>
+
+                <div class="flex items-center gap-3.5 pb-4 border-b border-slate-100">
+                    <div class="w-11 h-11 rounded-2xl bg-emerald-50 border border-emerald-100 text-emeraldaccent flex items-center justify-center shrink-0">
+                        <i data-lucide="check-circle-2" class="w-6 h-6"></i>
+                    </div>
+                    <div>
+                        <span class="text-[11px] font-bold uppercase tracking-wider text-emeraldaccent">Solusi Terukur</span>
+                        <h3 class="font-heading text-xl font-extrabold text-charcoal">Bersama Teman Tumbuh Digital</h3>
+                    </div>
+                </div>
+
+                <ul class="space-y-4 text-sm text-slate-600">
+                    <li class="flex items-start gap-3">
+                        <i data-lucide="check" class="w-5 h-5 text-emeraldaccent shrink-0 mt-0.5"></i>
+                        <span><strong class="text-charcoal">Target Pembeli Terstruktur:</strong> Kami bidik orang yang lokasi, minat, dan kebiasaannya paling cocok dengan produkmu.</span>
+                    </li>
+                    <li class="flex items-start gap-3">
+                        <i data-lucide="check" class="w-5 h-5 text-emeraldaccent shrink-0 mt-0.5"></i>
+                        <span><strong class="text-charcoal">Laporan Bahasa Indonesia Sederhana:</strong> Kamu terima ringkasan jelas: berapa modal iklan, berapa orang yang chat, dan berapa yang closing.</span>
+                    </li>
+                    <li class="flex items-start gap-3">
+                        <i data-lucide="check" class="w-5 h-5 text-emeraldaccent shrink-0 mt-0.5"></i>
+                        <span><strong class="text-charcoal">Landing Page Khusus Siap Closing:</strong> Halaman penawaran rapi yang membuat calon pembeli langsung yakin dan klik tombol order.</span>
+                    </li>
+                    <li class="flex items-start gap-3">
+                        <i data-lucide="check" class="w-5 h-5 text-emeraldaccent shrink-0 mt-0.5"></i>
+                        <span><strong class="text-charcoal">Kamu Fokus Kualitas Produk:</strong> Urusan riset, materi iklan, dan pemantauan harian ditangani oleh tim pendampingmu.</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- 4. 4-STEP SIMPLE WORKFLOW ("Cara Kerja Kami — Praktis & Transparan")  -->
+    <!-- ===================================================================== -->
+    <section class="py-16 sm:py-24 px-4 sm:px-6 bg-softgray border-y border-slate-200/80">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center max-w-2xl mx-auto mb-12 space-y-3">
+                <span class="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-widest text-emeraldaccent bg-emerald-50 border border-emerald-100 px-3.5 py-1.5 rounded-full">
+                    Alur Pendampingan
+                </span>
+                <h2 class="font-heading text-2xl sm:text-4xl font-extrabold text-charcoal">
+                    Cara Kerja Kami — Praktis & Transparan
+                </h2>
+                <p class="text-slate-600 text-sm sm:text-base">
+                    Tidak perlu bingung harus mulai dari mana. Cukup ikuti 4 langkah mudah ini untuk mulai mendatangkan pembeli.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Step 1 -->
+                <div class="bg-white border border-slate-200 rounded-3xl p-6 shadow-clean space-y-4">
+                    <div class="flex items-center justify-between">
+                        <span class="w-10 h-10 rounded-2xl bg-indigoaccent text-white font-heading font-extrabold text-base flex items-center justify-center">1</span>
+                        <span class="text-[11px] font-bold text-emeraldaccent bg-emerald-50 px-2.5 py-1 rounded-full">Gratis</span>
+                    </div>
+                    <h3 class="font-heading text-lg font-extrabold text-charcoal">Ngobrol & Audit Gratis</h3>
+                    <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                        Diskusi santai 15–30 menit via WhatsApp atau Zoom untuk membahas produk, target omzet, dan kendala jualanmu saat ini.
+                    </p>
+                </div>
+
+                <!-- Step 2 -->
+                <div class="bg-white border border-slate-200 rounded-3xl p-6 shadow-clean space-y-4">
+                    <div class="flex items-center justify-between">
+                        <span class="w-10 h-10 rounded-2xl bg-indigoaccent text-white font-heading font-extrabold text-base flex items-center justify-center">2</span>
+                        <span class="text-[11px] font-semibold text-slate-400">Hari 1–2</span>
+                    </div>
+                    <h3 class="font-heading text-lg font-extrabold text-charcoal">Riset Pembeli & Susun Strategi</h3>
+                    <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                        Kami tentukan siapa calon pembelimu, siapkan materi gambar/video iklan yang menarik, serta meramu kalimat penawaran promo.
+                    </p>
+                </div>
+
+                <!-- Step 3 -->
+                <div class="bg-white border border-slate-200 rounded-3xl p-6 shadow-clean space-y-4">
+                    <div class="flex items-center justify-between">
+                        <span class="w-10 h-10 rounded-2xl bg-indigoaccent text-white font-heading font-extrabold text-base flex items-center justify-center">3</span>
+                        <span class="text-[11px] font-semibold text-slate-400">Hari 3+</span>
+                    </div>
+                    <h3 class="font-heading text-lg font-extrabold text-charcoal">Jalankan Kampanye & Landing Page</h3>
+                    <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                        Iklan mulai ditayangkan secara terarah ke calon pembeli potensial dan diarahkan langsung ke WhatsApp atau halaman ordermu.
+                    </p>
+                </div>
+
+                <!-- Step 4 -->
+                <div class="bg-white border border-slate-200 rounded-3xl p-6 shadow-clean space-y-4">
+                    <div class="flex items-center justify-between">
+                        <span class="w-10 h-10 rounded-2xl bg-emeraldaccent text-white font-heading font-extrabold text-base flex items-center justify-center">4</span>
+                        <span class="text-[11px] font-semibold text-slate-400">Rutin</span>
+                    </div>
+                    <h3 class="font-heading text-lg font-extrabold text-charcoal">Pantau Laporan & Optimasi Harian</h3>
+                    <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                        Kami pantau hasil iklan setiap hari, mematikan iklan yang kurang efektif, dan mengirim laporan rutin dengan bahasa yang mudah dipahami.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- 5. 3 UMKM-FRIENDLY SERVICE PACKAGES                                   -->
+    <!-- ===================================================================== -->
+    <section class="py-16 sm:py-24 px-4 sm:px-6 max-w-6xl mx-auto">
+        <div class="text-center max-w-2xl mx-auto mb-12 space-y-3">
+            <span class="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-widest text-indigoaccent bg-indigo-50 border border-indigo-100 px-3.5 py-1.5 rounded-full">
+                Paket Pendampingan UMKM
+            </span>
+            <h2 class="font-heading text-2xl sm:text-4xl font-extrabold text-charcoal">
+                Pilih Paket yang Paling Pas untuk Usahamu
+            </h2>
+            <p class="text-slate-600 text-sm sm:text-base">
+                Biaya jasa transparan tanpa kontrak jangka panjang yang mengikat. Bisa upgrade kapan saja seiring naiknya omzet.
+            </p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-6 lg:gap-8 items-stretch">
+            
+            <!-- Paket 1: Mulai Jualan (Starter UMKM) -->
+            <div class="bg-white border border-slate-200 rounded-3xl p-6 sm:p-8 shadow-clean flex flex-col justify-between">
+                <div class="space-y-5">
+                    <div>
+                        <span class="text-xs font-bold uppercase tracking-wider text-slate-500">Cocok untuk Usaha Rintisan</span>
+                        <h3 class="font-heading text-xl sm:text-2xl font-extrabold text-charcoal mt-1">Mulai Jualan (Starter UMKM)</h3>
+                        <p class="text-xs text-slate-500 mt-1.5 leading-relaxed">
+                            Pas untuk UMKM yang baru ingin mencoba iklan berbayar secara terarah agar chat pembeli mulai rutin masuk.
+                        </p>
+                    </div>
+
+                    <div class="pb-5 border-b border-slate-100">
+                        <span class="text-xs text-slate-400 block">Biaya Jasa Pendampingan</span>
+                        <div class="flex items-baseline gap-1 mt-1">
+                            <span class="font-heading text-3xl font-extrabold text-charcoal">Rp 1.500.000</span>
+                            <span class="text-xs text-slate-500 font-medium">/ bln</span>
+                        </div>
+                    </div>
+
+                    <ul class="space-y-3 text-xs sm:text-sm text-slate-600">
+                        <li class="flex items-start gap-2.5">
+                            <i data-lucide="check-circle-2" class="w-4 h-4 text-emeraldaccent shrink-0 mt-0.5"></i>
+                            <span>Setup & kelola iklan <strong>Meta Ads (IG/FB) atau TikTok Ads</strong> (pilih 1 platform)</span>
+                        </li>
+                        <li class="flex items-start gap-2.5">
+                            <i data-lucide="check-circle-2" class="w-4 h-4 text-emeraldaccent shrink-0 mt-0.5"></i>
+                            <span><strong>4 desain materi iklan</strong> + penulisan teks promosi (copywriting)</span>
+                        </li>
+                        <li class="flex items-start gap-2.5">
+                            <i data-lucide="check-circle-2" class="w-4 h-4 text-emeraldaccent shrink-0 mt-0.5"></i>
+                            <span><strong>Riset audiens lokal</strong> (radius kota/kecamatan atau minat pembeli)</span>
+                        </li>
+                        <li class="flex items-start gap-2.5">
+                            <i data-lucide="check-circle-2" class="w-4 h-4 text-emeraldaccent shrink-0 mt-0.5"></i>
+                            <span><strong>Laporan mingguan via WhatsApp</strong> dalam bahasa sederhana</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="mt-8 pt-4">
+                    <a href="https://wa.me/6285831076236?text=Halo%20Teman%20Tumbuh%20Digital%2C%20saya%20tertarik%20dengan%20paket%20*Mulai%20Jualan%20(Starter%20UMKM)*%20seharga%20Rp%201.500.000%2Fbln.%20Boleh%20dijelaskan%20cara%20mulainya%3F" target="_blank" rel="noopener noreferrer" class="w-full py-3.5 px-5 rounded-2xl bg-softgray hover:bg-indigoaccent text-charcoal hover:text-white border border-slate-200 hover:border-indigoaccent font-bold text-sm flex items-center justify-center gap-2 transition">
+                        <span>Pilih Paket Ini</span>
+                        <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Paket 2: Makin Laris (Growth UMKM) [Badge: Paling Diminati] -->
+            <div class="bg-white border-2 border-indigoaccent rounded-3xl p-6 sm:p-8 shadow-card flex flex-col justify-between relative">
+                <div class="absolute -top-3.5 left-1/2 -translate-x-1/2 bg-indigoaccent text-white text-[11px] font-bold uppercase tracking-wider px-4 py-1 rounded-full shadow-sm">
+                    Paling Diminati
+                </div>
+
+                <div class="space-y-5">
+                    <div>
+                        <span class="text-xs font-bold uppercase tracking-wider text-indigoaccent">Rekomendasi Utama UMKM</span>
+                        <h3 class="font-heading text-xl sm:text-2xl font-extrabold text-charcoal mt-1">Makin Laris (Growth UMKM)</h3>
+                        <p class="text-xs text-slate-500 mt-1.5 leading-relaxed">
+                            Solusi lengkap dengan halaman jualan (Landing Page) khusus agar pengunjung iklan lebih mudah yakin dan langsung order.
+                        </p>
+                    </div>
+
+                    <div class="pb-5 border-b border-slate-100">
+                        <span class="text-xs text-slate-400 block">Biaya Jasa Pendampingan</span>
+                        <div class="flex items-baseline gap-1 mt-1">
+                            <span class="font-heading text-3xl font-extrabold text-indigoaccent">Rp 3.200.000</span>
+                            <span class="text-xs text-slate-500 font-medium">/ bln</span>
+                        </div>
+                    </div>
+
+                    <ul class="space-y-3 text-xs sm:text-sm text-slate-600">
+                        <li class="flex items-start gap-2.5">
+                            <i data-lucide="check-circle-2" class="w-4 h-4 text-emeraldaccent shrink-0 mt-0.5"></i>
+                            <span>Kelola penuh <strong>Meta Ads & TikTok Ads</strong> (2 platform sekaligus)</span>
+                        </li>
+                        <li class="flex items-start gap-2.5">
+                            <i data-lucide="check-circle-2" class="w-4 h-4 text-emeraldaccent shrink-0 mt-0.5"></i>
+                            <span><strong>1 Landing Page siap pakai</strong> fokus konversi WhatsApp / Checkout</span>
+                        </li>
+                        <li class="flex items-start gap-2.5">
+                            <i data-lucide="check-circle-2" class="w-4 h-4 text-emeraldaccent shrink-0 mt-0.5"></i>
+                            <span><strong>8 desain / video pendek iklan</strong> (Reels & TikTok) yang menarik perhatian</span>
+                        </li>
+                        <li class="flex items-start gap-2.5">
+                            <i data-lucide="check-circle-2" class="w-4 h-4 text-emeraldaccent shrink-0 mt-0.5"></i>
+                            <span><strong>Optimasi harian & tracking konversi</strong> (Pixel & retargeting calon pembeli)</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="mt-8 pt-4">
+                    <a href="https://wa.me/6285831076236?text=Halo%20Teman%20Tumbuh%20Digital%2C%20saya%20tertarik%20dengan%20paket%20*Makin%20Laris%20(Growth%20UMKM)*%20seharga%20Rp%203.200.000%2Fbln.%20Bisa%20jadwalkan%20diskusi%3F" target="_blank" rel="noopener noreferrer" class="w-full py-3.5 px-5 rounded-2xl bg-indigoaccent hover:bg-indigo-700 text-white font-bold text-sm shadow-clean flex items-center justify-center gap-2 transition transform hover:-translate-y-0.5">
+                        <span>Pilih Paket Ini</span>
+                        <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Paket 3: Scale-Up Brand (Full-Funnel) -->
+            <div class="bg-white border border-slate-200 rounded-3xl p-6 sm:p-8 shadow-clean flex flex-col justify-between">
+                <div class="space-y-5">
+                    <div>
+                        <span class="text-xs font-bold uppercase tracking-wider text-emeraldaccent">Ekspansi & Dominasi Pasar</span>
+                        <h3 class="font-heading text-xl sm:text-2xl font-extrabold text-charcoal mt-1">Scale-Up Brand (Full-Funnel)</h3>
+                        <p class="text-xs text-slate-500 mt-1.5 leading-relaxed">
+                            Untuk bisnis yang sudah berjalan stabil dan ingin memperbesar skala penjualan ke seluruh Indonesia.
+                        </p>
+                    </div>
+
+                    <div class="pb-5 border-b border-slate-100">
+                        <span class="text-xs text-slate-400 block">Biaya Jasa Pendampingan</span>
+                        <div class="flex items-baseline gap-1 mt-1">
+                            <span class="font-heading text-3xl font-extrabold text-charcoal">Rp 6.500.000</span>
+                            <span class="text-xs text-slate-500 font-medium">/ bln</span>
+                        </div>
+                    </div>
+
+                    <ul class="space-y-3 text-xs sm:text-sm text-slate-600">
+                        <li class="flex items-start gap-2.5">
+                            <i data-lucide="check-circle-2" class="w-4 h-4 text-emeraldaccent shrink-0 mt-0.5"></i>
+                            <span>Multi-channel <strong>Meta + TikTok + Google Search Ads</strong></span>
+                        </li>
+                        <li class="flex items-start gap-2.5">
+                            <i data-lucide="check-circle-2" class="w-4 h-4 text-emeraldaccent shrink-0 mt-0.5"></i>
+                            <span><strong>Custom Landing Page + A/B Testing</strong> untuk mencari penawaran paling laris</span>
+                        </li>
+                        <li class="flex items-start gap-2.5">
+                            <i data-lucide="check-circle-2" class="w-4 h-4 text-emeraldaccent shrink-0 mt-0.5"></i>
+                            <span><strong>15 materi kreatif iklan</strong> (gambar & video pendek) setiap bulan</span>
+                        </li>
+                        <li class="flex items-start gap-2.5">
+                            <i data-lucide="check-circle-2" class="w-4 h-4 text-emeraldaccent shrink-0 mt-0.5"></i>
+                            <span><strong>Konsultasi strategi mingguan</strong> & evaluasi funnel penjualan menyeluruh</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="mt-8 pt-4">
+                    <a href="https://wa.me/6285831076236?text=Halo%20Teman%20Tumbuh%20Digital%2C%20saya%20tertarik%20dengan%20paket%20*Scale-Up%20Brand%20(Full-Funnel)*%20seharga%20Rp%206.500.000%2Fbln.%20Mohon%20informasi%20detailnya." target="_blank" rel="noopener noreferrer" class="w-full py-3.5 px-5 rounded-2xl bg-softgray hover:bg-indigoaccent text-charcoal hover:text-white border border-slate-200 hover:border-indigoaccent font-bold text-sm flex items-center justify-center gap-2 transition">
+                        <span>Pilih Paket Ini</span>
+                        <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                    </a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- 6. INTERACTIVE UMKM AD BUDGET & SALES SIMULATOR                       -->
+    <!-- ===================================================================== -->
+    <section id="simulasi-budget" class="py-16 sm:py-24 px-4 sm:px-6 bg-softgray border-y border-slate-200/80">
+        <div class="max-w-5xl mx-auto">
+            <div class="text-center max-w-2xl mx-auto mb-12 space-y-3">
+                <span class="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-widest text-indigoaccent bg-indigo-50 border border-indigo-100 px-3.5 py-1.5 rounded-full">
+                    Kalkulator Interaktif
+                </span>
+                <h2 class="font-heading text-2xl sm:text-4xl font-extrabold text-charcoal">
+                    Simulasi Budget Iklan & Potensi Pembeli
+                </h2>
+                <p class="text-slate-600 text-sm sm:text-base">
+                    Pilih jenis usahamu dan geser perkiraan saldo iklan bulanan untuk melihat gambaran calon pembeli yang bisa dijangkau.
+                </p>
+            </div>
+
+            <div class="bg-white border border-slate-200 rounded-3xl p-6 sm:p-8 shadow-card space-y-8">
+                <!-- Business Category Selector Pills -->
+                <div class="space-y-2.5">
+                    <span class="text-xs font-bold uppercase tracking-wider text-slate-500 block">1. Pilih Kategori Usaha Anda:</span>
+                    <div class="flex flex-wrap gap-2.5">
+                        <button type="button" onclick="selectSimCategory('kuliner', this)" class="sim-cat-btn active px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-indigoaccent text-white shadow-sm transition cursor-pointer">
+                            🍜 Kuliner & F&B
+                        </button>
+                        <button type="button" onclick="selectSimCategory('fashion', this)" class="sim-cat-btn px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-softgray text-slate-700 border border-slate-200 hover:border-indigoaccent transition cursor-pointer">
+                            👗 Fashion & Skincare
+                        </button>
+                        <button type="button" onclick="selectSimCategory('jasa', this)" class="sim-cat-btn px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-softgray text-slate-700 border border-slate-200 hover:border-indigoaccent transition cursor-pointer">
+                            🛠️ Jasa & Lokal
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Interactive Slider Rp 1.500.000 - Rp 25.000.000/month -->
+                <div class="space-y-4">
+                    <div class="flex flex-wrap items-center justify-between gap-2">
+                        <label for="umkm-budget-slider" class="text-xs font-bold uppercase tracking-wider text-slate-500">
+                            2. Perkiraan Saldo Iklan Bulanan (ke Meta/TikTok/Google):
+                        </label>
+                        <span id="sim-budget-display" class="font-heading text-2xl sm:text-3xl font-extrabold text-indigoaccent bg-indigo-50 border border-indigo-100 px-4 py-1.5 rounded-2xl">
+                            Rp 5.000.000
+                        </span>
+                    </div>
+
+                    <input 
+                        type="range" 
+                        id="umkm-budget-slider" 
+                        min="1500000" 
+                        max="25000000" 
+                        step="500000" 
+                        value="5000000" 
+                        oninput="updateUmkmSimulator()"
+                        class="w-full h-2.5 bg-slate-200 rounded-lg appearance-none cursor-pointer accent-indigoaccent"
+                    >
+
+                    <div class="flex justify-between text-xs font-medium text-slate-400">
+                        <span>Rp 1,5 Juta (Rp 50rb/hari)</span>
+                        <span>Rp 12,5 Juta</span>
+                        <span>Rp 25 Juta</span>
+                    </div>
+                </div>
+
+                <!-- Dynamic Output Cards (4 Metrics) -->
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+                    <div class="bg-softgray border border-slate-200/80 rounded-2xl p-4 sm:p-5">
+                        <span class="text-xs font-semibold text-slate-500 block">Estimasi Jangkauan</span>
+                        <span id="sim-reach" class="font-heading text-xl sm:text-2xl font-extrabold text-charcoal mt-1.5 block">71.400+</span>
+                        <span class="text-[11px] text-slate-400 mt-1 block">Orang melihat iklanmu</span>
+                    </div>
+
+                    <div class="bg-softgray border border-slate-200/80 rounded-2xl p-4 sm:p-5">
+                        <span class="text-xs font-semibold text-slate-500 block">Potensi Chat Pembeli</span>
+                        <span id="sim-chats" class="font-heading text-xl sm:text-2xl font-extrabold text-indigoaccent mt-1.5 block">200 - 280</span>
+                        <span class="text-[11px] text-slate-400 mt-1 block">Chat WA / DM masuk</span>
+                    </div>
+
+                    <div class="bg-softgray border border-slate-200/80 rounded-2xl p-4 sm:p-5">
+                        <span class="text-xs font-semibold text-slate-500 block">Potensi Transaksi</span>
+                        <span id="sim-orders" class="font-heading text-xl sm:text-2xl font-extrabold text-emeraldaccent mt-1.5 block">60 - 95</span>
+                        <span class="text-[11px] text-slate-400 mt-1 block">Estimasi order closing</span>
+                    </div>
+
+                    <div class="bg-indigo-50/70 border border-indigo-100 rounded-2xl p-4 sm:p-5">
+                        <span class="text-xs font-semibold text-indigoaccent block">Rekomendasi Paket</span>
+                        <span id="sim-package" class="font-heading text-base sm:text-lg font-extrabold text-charcoal mt-2 block leading-snug">Makin Laris (Growth UMKM)</span>
+                        <span class="text-[11px] text-slate-500 mt-1 block">Paling pas untuk skala ini</span>
+                    </div>
+                </div>
+
+                <!-- Direct WhatsApp Button -->
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pt-4 border-t border-slate-100">
+                    <p class="text-xs text-slate-500 leading-relaxed max-w-lg">
+                        *Angka simulasi dihitung berdasarkan rata-rata biaya per klik & konversi UMKM di masing-masing kategori usaha.
+                    </p>
+                    <a id="btn-sim-wa" href="https://wa.me/6285831076236" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 bg-emeraldaccent hover:bg-emerald-700 text-white font-bold text-sm px-6 py-3.5 rounded-2xl shadow-clean shrink-0 transition transform hover:-translate-y-0.5">
+                        <i data-lucide="message-circle" class="w-4 h-4"></i>
+                        <span>Konsultasikan Simulasi Ini via WhatsApp</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- 7. UMKM SOCIAL PROOF / TESTIMONIALS & GUARANTEE BANNER                -->
+    <!-- ===================================================================== -->
+    <section class="py-16 sm:py-24 px-4 sm:px-6 max-w-6xl mx-auto">
+        <div class="text-center max-w-2xl mx-auto mb-12 space-y-3">
+            <span class="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-widest text-emeraldaccent bg-emerald-50 border border-emerald-100 px-3.5 py-1.5 rounded-full">
+                Cerita Pemilik UMKM
+            </span>
+            <h2 class="font-heading text-2xl sm:text-4xl font-extrabold text-charcoal">
+                Mereka Sudah Membuktikan Hasilnya
+            </h2>
+            <p class="text-slate-600 text-sm sm:text-base">
+                Dari usaha minuman literan rumahan hingga jasa perawatan sepatu lokal—semua bertumbuh lewat langkah yang terukur.
+            </p>
+        </div>
+
+        <!-- 3 Authentic UMKM Owner Testimonials -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-10">
+            <!-- Testimoni 1: Usaha Kopi Literan / Kuliner -->
+            <div class="bg-white border border-slate-200 rounded-3xl p-6 sm:p-7 shadow-clean flex flex-col justify-between space-y-5">
+                <div class="space-y-4">
+                    <div class="flex items-center justify-between">
+                        <div class="flex items-center gap-1 text-amber-400">
+                            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        </div>
+                        <span class="text-[11px] font-bold bg-emerald-50 text-emeraldaccent px-2.5 py-1 rounded-full">Order Naik 2.5x</span>
+                    </div>
+                    <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                        "Dulu sering coba boost post Instagram sendiri tapi yang beli cuma teman dekat. Dibantu Teman Tumbuh Digital bikinin promo kopi literan dan target radius 8 km dari kedai, tiap pagi chat WA pesanan langsung rame."
+                    </p>
+                </div>
+                <div class="flex items-center gap-3 pt-4 border-t border-slate-100">
+                    <div class="w-10 h-10 rounded-full bg-indigo-100 text-indigoaccent font-heading font-bold text-sm flex items-center justify-center shrink-0">
+                        RF
+                    </div>
+                    <div>
+                        <h4 class="font-heading font-bold text-sm text-charcoal">Mas Reza Febrian</h4>
+                        <span class="text-xs text-slate-500">Pemilik Kopi Sore Literan (Kuliner)</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Testimoni 2: Brand Hijab Lokal -->
+            <div class="bg-white border border-slate-200 rounded-3xl p-6 sm:p-7 shadow-clean flex flex-col justify-between space-y-5">
+                <div class="space-y-4">
+                    <div class="flex items-center justify-between">
+                        <div class="flex items-center gap-1 text-amber-400">
+                            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        </div>
+                        <span class="text-[11px] font-bold bg-indigo-50 text-indigoaccent px-2.5 py-1 rounded-full">ROAS 4.6x</span>
+                    </div>
+                    <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                        "Suka banget karena timnya sabar jelasin pakai bahasa yang gampang dimengerti. Landing page katalog hijab kami dibuat rapi, jadi pembeli nggak banyak tanya ulang dan langsung transfer. Stok batch baru habis dalam seminggu!"
+                    </p>
+                </div>
+                <div class="flex items-center gap-3 pt-4 border-t border-slate-100">
+                    <div class="w-10 h-10 rounded-full bg-emerald-100 text-emeraldaccent font-heading font-bold text-sm flex items-center justify-center shrink-0">
+                        SA
+                    </div>
+                    <div>
+                        <h4 class="font-heading font-bold text-sm text-charcoal">Mbak Siti Aminah</h4>
+                        <span class="text-xs text-slate-500">Owner Nirmala Scarf (Brand Hijab Lokal)</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Testimoni 3: Jasa Cuci Sepatu / Laundry -->
+            <div class="bg-white border border-slate-200 rounded-3xl p-6 sm:p-7 shadow-clean flex flex-col justify-between space-y-5">
+                <div class="space-y-4">
+                    <div class="flex items-center justify-between">
+                        <div class="flex items-center gap-1 text-amber-400">
+                            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        </div>
+                        <span class="text-[11px] font-bold bg-emerald-50 text-emeraldaccent px-2.5 py-1 rounded-full">+140% Pickup</span>
+                    </div>
+                    <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                        "Iklan TikTok lokal dan Google Search bikin layanan antar-jemput cuci sepatu kami penuh terus terutama akhir pekan. Saya tinggal fokus ngurus tim cuci di workshop, urusan promosi sudah beres."
+                    </p>
+                </div>
+                <div class="flex items-center gap-3 pt-4 border-t border-slate-100">
+                    <div class="w-10 h-10 rounded-full bg-indigo-100 text-indigoaccent font-heading font-bold text-sm flex items-center justify-center shrink-0">
+                        DP
+                    </div>
+                    <div>
+                        <h4 class="font-heading font-bold text-sm text-charcoal">Dimas Pratama</h4>
+                        <span class="text-xs text-slate-500">Founder KilapShoes Care (Jasa Lokal)</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Trust & Risk-Reversal Guarantee Box -->
+        <div class="bg-emerald-50/70 border border-emerald-200 rounded-3xl p-6 sm:p-8 flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+            <div class="flex items-start gap-4">
+                <div class="w-12 h-12 rounded-2xl bg-emeraldaccent text-white flex items-center justify-center shrink-0 shadow-sm">
+                    <i data-lucide="shield-check" class="w-6 h-6"></i>
+                </div>
+                <div class="space-y-1">
+                    <span class="text-xs font-bold uppercase tracking-wider text-emeraldaccent">Jaminan Keamanan & Transparansi</span>
+                    <h3 class="font-heading text-lg sm:text-xl font-extrabold text-charcoal">
+                        Komitmen Transparansi 100% — Akun iklan milikmu sendiri, tanpa biaya tersembunyi, dan laporan mudah dipahami.
+                    </h3>
+                    <p class="text-xs sm:text-sm text-slate-600">
+                        Kamu memegang penuh akses akun iklan dan pembayaran saldo iklan langsung ke Meta/TikTok/Google sehingga semua pengeluaran tercatat jujur.
+                    </p>
+                </div>
+            </div>
+            <a href="https://wa.me/6285831076236?text=Halo%20Teman%20Tumbuh%20Digital%2C%20saya%20ingin%20tanya%20lebih%20lanjut%20tentang%20sistem%20pendampingan%20UMKM." target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 bg-white hover:bg-emeraldaccent text-charcoal hover:text-white border border-emerald-200 hover:border-emeraldaccent font-bold text-xs sm:text-sm px-5 py-3.5 rounded-2xl shadow-clean shrink-0 transition">
+                <span>Tanya Tim Kami</span>
+                <i data-lucide="arrow-right" class="w-4 h-4"></i>
+            </a>
+        </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- 8. INTERACTIVE FAQ ACCORDION                                          -->
+    <!-- ===================================================================== -->
+    <section class="py-16 sm:py-24 px-4 sm:px-6 bg-softgray border-y border-slate-200/80">
+        <div class="max-w-3xl mx-auto">
+            <div class="text-center mb-12 space-y-3">
+                <span class="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-widest text-indigoaccent bg-indigo-50 border border-indigo-100 px-3.5 py-1.5 rounded-full">
+                    Tanya Jawab
+                </span>
+                <h2 class="font-heading text-2xl sm:text-4xl font-extrabold text-charcoal">
+                    Pertanyaan yang Sering Ditanyakan Pemilik UMKM
+                </h2>
+                <p class="text-slate-600 text-sm sm:text-base">
+                    Masih ragu atau bingung soal cara kerjanya? Simak jawaban jujur dari pertanyaan yang paling sering diajukan klien kami.
+                </p>
+            </div>
+
+            <div class="space-y-3.5" id="faq-container">
+                <!-- FAQ 1 -->
+                <div class="bg-white border border-slate-200 rounded-2xl overflow-hidden shadow-clean">
+                    <button type="button" onclick="toggleFaq(0)" class="w-full px-5 sm:px-6 py-4.5 py-4 text-left flex items-center justify-between gap-4 cursor-pointer">
+                        <span class="font-heading font-bold text-sm sm:text-base text-charcoal">
+                            1. Apakah biaya paket sudah termasuk saldo iklan ke Meta/TikTok/Google?
+                        </span>
+                        <i data-lucide="chevron-down" id="faq-icon-0" class="w-5 h-5 text-slate-400 shrink-0 transition-transform duration-200"></i>
+                    </button>
+                    <div id="faq-answer-0" class="hidden px-5 sm:px-6 pb-5 text-xs sm:text-sm text-slate-600 leading-relaxed border-t border-slate-100 pt-3.5">
+                        Belum termasuk. Biaya paket adalah biaya jasa tim kami untuk meriset audiens, membuat materi iklan, merancang landing page, dan mengoptimasi kampanye setiap hari. Saldo iklan dibayarkan langsung oleh Anda ke akun iklan milik usaha Anda sendiri (bisa mulai dari Rp 50.000/hari) agar 100% transparan dan tidak ada mark-up saldo iklan.
+                    </div>
+                </div>
+
+                <!-- FAQ 2 -->
+                <div class="bg-white border border-slate-200 rounded-2xl overflow-hidden shadow-clean">
+                    <button type="button" onclick="toggleFaq(1)" class="w-full px-5 sm:px-6 py-4 text-left flex items-center justify-between gap-4 cursor-pointer">
+                        <span class="font-heading font-bold text-sm sm:text-base text-charcoal">
+                            2. Usaha saya masih baru dan modal terbatas, apakah bisa mulai dulu?
+                        </span>
+                        <i data-lucide="chevron-down" id="faq-icon-1" class="w-5 h-5 text-slate-400 shrink-0 transition-transform duration-200"></i>
+                    </button>
+                    <div id="faq-answer-1" class="hidden px-5 sm:px-6 pb-5 text-xs sm:text-sm text-slate-600 leading-relaxed border-t border-slate-100 pt-3.5">
+                        Sangat bisa! Justru di tahap awal inilah penting untuk tidak salah langkah agar modal terbatas tidak terbuang sia-sia. Kamu bisa mulai dari paket <strong>Mulai Jualan (Starter UMKM)</strong> dengan budget iklan harian kecil untuk menguji penawaran mana yang paling disukai pembeli, lalu perlahan dinaikkan setelah mulai profit.
+                    </div>
+                </div>
+
+                <!-- FAQ 3 -->
+                <div class="bg-white border border-slate-200 rounded-2xl overflow-hidden shadow-clean">
+                    <button type="button" onclick="toggleFaq(2)" class="w-full px-5 sm:px-6 py-4 text-left flex items-center justify-between gap-4 cursor-pointer">
+                        <span class="font-heading font-bold text-sm sm:text-base text-charcoal">
+                            3. Berapa lama sampai mulai ada chat pembeli yang masuk?
+                        </span>
+                        <i data-lucide="chevron-down" id="faq-icon-2" class="w-5 h-5 text-slate-400 shrink-0 transition-transform duration-200"></i>
+                    </button>
+                    <div id="faq-answer-2" class="hidden px-5 sm:px-6 pb-5 text-xs sm:text-sm text-slate-600 leading-relaxed border-t border-slate-100 pt-3.5">
+                        Setelah persiapan materi selesai (sekitar 2–3 hari kerja) dan iklan mulai tayang, biasanya chat atau kunjungan calon pembeli sudah mulai masuk dalam <strong>24–48 jam pertama</strong>. Di minggu pertama dan kedua, sistem iklan akan terus kami latih (fase <em>learning & optimasi</em>) agar biaya per pembelinya semakin murah dan stabil.
+                    </div>
+                </div>
+
+                <!-- FAQ 4 -->
+                <div class="bg-white border border-slate-200 rounded-2xl overflow-hidden shadow-clean">
+                    <button type="button" onclick="toggleFaq(3)" class="w-full px-5 sm:px-6 py-4 text-left flex items-center justify-between gap-4 cursor-pointer">
+                        <span class="font-heading font-bold text-sm sm:text-base text-charcoal">
+                            4. Apakah saya harus jago desain atau bikin video sendiri?
+                        </span>
+                        <i data-lucide="chevron-down" id="faq-icon-3" class="w-5 h-5 text-slate-400 shrink-0 transition-transform duration-200"></i>
+                    </button>
+                    <div id="faq-answer-3" class="hidden px-5 sm:px-6 pb-5 text-xs sm:text-sm text-slate-600 leading-relaxed border-t border-slate-100 pt-3.5">
+                        Tidak perlu! Kamu cukup kirimkan foto atau rekaman video mentah produkmu lewat HP saja (nanti kami berikan panduan pengambilan gambar yang simpel). Tim kreatif kami yang akan mengeditnya menjadi poster promosi atau video pendek iklan yang menarik dan siap tayang.
+                    </div>
+                </div>
+
+                <!-- FAQ 5 -->
+                <div class="bg-white border border-slate-200 rounded-2xl overflow-hidden shadow-clean">
+                    <button type="button" onclick="toggleFaq(4)" class="w-full px-5 sm:px-6 py-4 text-left flex items-center justify-between gap-4 cursor-pointer">
+                        <span class="font-heading font-bold text-sm sm:text-base text-charcoal">
+                            5. Bagaimana cara melihat laporan hasil iklannya?
+                        </span>
+                        <i data-lucide="chevron-down" id="faq-icon-4" class="w-5 h-5 text-slate-400 shrink-0 transition-transform duration-200"></i>
+                    </button>
+                    <div id="faq-answer-4" class="hidden px-5 sm:px-6 pb-5 text-xs sm:text-sm text-slate-600 leading-relaxed border-t border-slate-100 pt-3.5">
+                        Setiap minggu kami mengirimkan ringkasan laporan langsung ke WhatsApp-mu dengan bahasa Indonesia yang mudah dipahami—berisi total saldo terpakai, jumlah orang yang melihat iklan, jumlah klik ke WhatsApp/website, serta rencana perbaikan untuk minggu berikutnya.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- 9. FINAL URGENCY CTA & QUICK AUDIT FORM                               -->
+    <!-- ===================================================================== -->
+    <section id="klaim-audit" class="py-16 sm:py-24 px-4 sm:px-6 max-w-5xl mx-auto">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
+            
+            <!-- Kolom Kiri: Scarcity Reminder & Penjelasan -->
+            <div class="lg:col-span-5 space-y-5">
+                <div class="inline-flex items-center gap-2 text-xs font-bold bg-amber-50 text-amber-800 border border-amber-200 px-3.5 py-1.5 rounded-full">
+                    <span class="w-2 h-2 rounded-full bg-amber-500 animate-pulse"></span>
+                    <span>Slot Pendampingan Minggu Ini Tersisa 4 UMKM</span>
+                </div>
+
+                <h2 class="font-heading text-2xl sm:text-4xl font-extrabold text-charcoal leading-tight">
+                    Mau Tahu Kenapa Penjualan Online Belum Maksimal?
+                </h2>
+
+                <p class="text-sm text-slate-600 leading-relaxed">
+                    Isi form singkat di samping untuk mendapatkan sesi <strong>Audit & Konsultasi Gratis</strong>. Kami akan cek akun media sosial atau strategi promosimu saat ini dan berikan saran praktis yang langsung bisa diterapkan.
+                </p>
+
+                <div class="bg-softgray border border-slate-200 rounded-2xl p-4 space-y-2.5 text-xs text-slate-600">
+                    <div class="flex items-center gap-2 font-bold text-charcoal">
+                        <i data-lucide="sparkles" class="w-4 h-4 text-indigoaccent"></i>
+                        <span>Yang Anda Dapatkan (100% Gratis):</span>
+                    </div>
+                    <p class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-emeraldaccent shrink-0"></i> Evaluasi tampilan Instagram/TikTok & penawaran produk</p>
+                    <p class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-emeraldaccent shrink-0"></i> Rekomendasi strategi iklan sesuai modal usahamu</p>
+                    <p class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-emeraldaccent shrink-0"></i> Tanpa paksaan harus langsung berlangganan</p>
+                </div>
+            </div>
+
+            <!-- Kolom Kanan: Simple 3-Field Form -->
+            <div class="lg:col-span-7 bg-white border border-slate-200 rounded-3xl p-6 sm:p-8 shadow-card">
+                <form onsubmit="handleQuickAuditSubmit(event)" class="space-y-4">
+                    <div>
+                        <label for="owner-name" class="block text-xs font-bold text-charcoal mb-1.5">1. Nama Pemilik Usaha *</label>
+                        <input type="text" id="owner-name" required placeholder="Contoh: Ibu Rina / Mas Bagus" class="w-full px-4 py-3.5 rounded-xl bg-softgray border border-slate-200 text-sm text-charcoal focus:outline-none focus:border-indigoaccent focus:bg-white transition">
+                    </div>
+
+                    <div>
+                        <label for="brand-info" class="block text-xs font-bold text-charcoal mb-1.5">2. Nama Brand / Jenis Usaha *</label>
+                        <input type="text" id="brand-info" required placeholder="Contoh: Dapur Bu Rina (Katering & Kue Kering)" class="w-full px-4 py-3.5 rounded-xl bg-softgray border border-slate-200 text-sm text-charcoal focus:outline-none focus:border-indigoaccent focus:bg-white transition">
+                    </div>
+
+                    <div>
+                        <label for="main-problem" class="block text-xs font-bold text-charcoal mb-1.5">3. Kendala Utama Jualan Online *</label>
+                        <textarea id="main-problem" rows="3" required placeholder="Contoh: Sudah rutin posting di Instagram tapi yang tanya masih sepi, dan bingung cara mulai iklan yang hemat..." class="w-full px-4 py-3.5 rounded-xl bg-softgray border border-slate-200 text-sm text-charcoal focus:outline-none focus:border-indigoaccent focus:bg-white transition"></textarea>
+                    </div>
+
+                    <button type="submit" class="w-full py-4 px-6 rounded-2xl bg-indigoaccent hover:bg-indigo-700 text-white font-bold text-sm sm:text-base shadow-clean flex items-center justify-center gap-2 transition transform hover:-translate-y-0.5 cursor-pointer">
+                        <i data-lucide="message-circle" class="w-5 h-5"></i>
+                        <span>Klaim Audit Gratis via WhatsApp</span>
+                    </button>
+
+                    <p class="text-[11px] text-center text-slate-400">
+                        Langsung terhubung ke WhatsApp pendamping kami di <strong class="text-slate-600">0858-3107-6236</strong>
+                    </p>
+                </form>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- 10. MINIMALIST FOOTER                                                 -->
+    <!-- ===================================================================== -->
+    <footer class="bg-softgray border-t border-slate-200/80 py-10 px-4 text-center">
+        <div class="max-w-4xl mx-auto space-y-3">
+            <div class="inline-flex items-center gap-2 justify-center">
+                <div class="w-7 h-7 rounded-lg bg-indigoaccent text-white flex items-center justify-center">
+                    <i data-lucide="sprout" class="w-4 h-4"></i>
+                </div>
+                <span class="font-heading font-extrabold text-charcoal text-base">
+                    Teman Tumbuh <span class="text-indigoaccent">Digital</span>
+                </span>
+            </div>
+
+            <p class="text-xs sm:text-sm font-medium text-slate-600">
+                Teman Tumbuh Digital — Bantu UMKM Naik Kelas Lewat Pemasaran Digital yang Terukur.
+            </p>
+
+            <div class="pt-1">
+                <a href="https://wa.me/6285831076236?text=Halo%20Teman%20Tumbuh%20Digital%2C%20saya%20ingin%20konsultasi%20mengenai%20pemasaran%20digital%20untuk%20usaha%20saya." target="_blank" rel="noopener no
